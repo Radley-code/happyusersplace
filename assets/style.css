@@ -33,6 +33,7 @@ ul {
   flex-direction: column;
   max-width: max-content;
 }
+
 body {
   /* Animated gradient background */
   background: linear-gradient(-45deg, #e3ffe8, #f7cac9, #92a8d1, #6a0606);
@@ -56,6 +57,7 @@ body {
     background-position: 0% 50%;
   }
 }
+
 .createdesign {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(10px);
@@ -69,6 +71,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.5);
   box-shadow: 0 6px 6px rgba(0, 0, 0, 0.5);
 }
+
 .content {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(10px);
@@ -79,8 +82,7 @@ body {
   padding: 20px;
   text-align: left;
   border-radius: 10%;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 0px 10px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
 
 a::after {
@@ -93,13 +95,16 @@ a::after {
   left: 50%;
   transition: all 0.3s ease;
 }
+
 a:hover::after {
   width: 100%;
   left: 0;
 }
+
 a:hover {
   color: #520707;
 }
+
 @media (max-width: 480px) {
   .content {
     width: max-content;
