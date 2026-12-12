@@ -50,9 +50,11 @@ body {
   0% {
     background-position: 0% 50%;
   }
+
   50% {
     background-position: 100% 50%;
   }
+
   100% {
     background-position: 0% 50%;
   }
@@ -61,13 +63,11 @@ body {
 .createdesign {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(10px);
-
   margin: 40px auto;
   padding: 20px;
   text-align: center;
   width: max-content;
   border-radius: 30%;
-
   border: 1px solid rgba(255, 255, 255, 0.5);
   box-shadow: 0 6px 6px rgba(0, 0, 0, 0.5);
 }
@@ -109,6 +109,7 @@ a:hover {
   .content {
     width: max-content;
   }
+
   .content2 {
     padding: 1rem;
     min-width: 100%;
